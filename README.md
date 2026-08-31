@@ -4,6 +4,10 @@ Automatically extract form fields from PDF documents (like MLS Land Data Forms) 
 
 ## How It Works
 
+![PDF Form Processing Flow](./form-processing-flow.png)
+
+## Processing Flow
+
 The pipeline runs in three steps:
 
 1. **AI Setup** — `ai.js` initializes the AI client/configuration used for field mapping later in the pipeline.
