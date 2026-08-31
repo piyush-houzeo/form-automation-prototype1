@@ -32,7 +32,7 @@ ${pdfText}`;
 }
 
 async function main() {
-  const pdfText = await extractPdfText("Residential Listing Stellar.pdf", []);
+  const pdfText = await extractPdfText("Florence_Darlington__Pee_Dee_MLS__Land_3 1 (1).pdf", []);
   const fields = await mapFields(pdfText);
 
   console.log(`Found ${fields.length} fields:\n`);
