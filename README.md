@@ -4,7 +4,7 @@ Automatically extract form fields from PDF documents (like MLS Land Data Forms) 
 
 ## How It Works
 
-![PDF Form Processing Flow](./PDF to IDX_RESO Autofill Pipeline (1).png)
+![PDF Form Processing Flow](./form-processing-flow.png)
 
 ## Processing Flow
 
