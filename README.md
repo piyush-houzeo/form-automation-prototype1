@@ -35,7 +35,7 @@ GEMINI_API_KEY=your_actual_key_here
 
    **Getting a key:**
    - Generate your own free key at [Google AI Studio](https://aistudio.google.com/app/apikey), **or**
-   - If you don't have one, contact **Piyush** for a shared key to use for testing.
+   - If you don't have one, contact for a shared key to use for testing.
 
    > `.env` is git-ignored and never committed — this step must be done manually on every machine/clone.
 
